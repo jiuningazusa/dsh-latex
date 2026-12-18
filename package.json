@@ -1,0 +1,35 @@
+{
+  "name": "@local/dsh-latex",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "LaTeX formula rendering for DeepSeek Harness: a `latex` tool that turns TeX into a typeset SVG the conversation displays inline.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./client": "./client.js"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "render.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "dependencies": {
+    "mathjax-full": "3.2.2"
+  }
+}

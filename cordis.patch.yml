@@ -1,0 +1,29 @@
+- insert:
+    - id: latex-formula
+      name: '@local/dsh-latex'
+      config:
+        outputDir: latex/formulas
+        theme: paper
+        fontSize: 22
+        padding: 8
+        maxWidth: 900
+        # auto: try a real TeX toolchain first, fall back to MathJax silently.
+        engine: auto
+        # both = 公式源码 + 图片；image = 只出图（不写 $…$ 源码）
+        prompt: both
+        # 渲染放大倍率：1 = 原始尺寸；公式图是矢量，放大后依然清晰
+        scale: 1.75
+        # 普通对话是否附加公式图片：true = 出图；false = 只在明确要求时出图
+        attachImages: true
+        # 图片再包一层链接：lightbox 不可用的环境下，点击直接打开原文件
+        imageLink: false
+        tex:
+          # auto | native | wsl — which toolchain to look for.
+          driver: auto
+          latex: latex
+          dvisvgm: dvisvgm
+          # WSL distribution name; empty means the default one.
+          distro: ''
+          timeoutMs: 60000
+          preamble: []
+          workDir: .latex-work

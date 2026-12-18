@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="LaTeX formula">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f6feb"/>
+      <stop offset="1" stop-color="#6e40c9"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)"/>
+  <path d="M36 12c-6 0-10 4-10 10 0 9 4 15 4 24 0 6-4 8-9 8" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
+  <rect x="40" y="25" width="13" height="3.6" rx="1.8" fill="#ffffff"/>
+  <rect x="40" y="37" width="13" height="3.6" rx="1.8" fill="#ffffff"/>
+</svg>

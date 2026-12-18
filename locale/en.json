@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LaTeX Formulas",
+    "description": "Adds a `latex` tool that typesets TeX math into SVG images the conversation shows inline, so every formula appears as a real LaTeX formula instead of raw TeX."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LaTeX 公式",
+    "description": "提供 `latex` 工具：把 TeX 数学公式排版成 SVG 图片，对话里直接内联显示，让每个公式都以真正的 LaTeX 排版呈现，而不是裸露的 TeX 源码。"
+  }
+}
